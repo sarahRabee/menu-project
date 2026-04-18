@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - Sushi Roll</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            background-image: url(folder/ObjectsBackground.png);
+            background-attachment: fixed;
+            background-position: center center;
+            background-repeat: repeat;
+            color: #000000;
+            font-size: 13px;
+            line-height: 1.1875;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 90vh;
+        }
+        .order-container {
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 500px;
+            padding: 30px;
+            border-top: 6px solid #8e0000;
+        }
+
+        h1 {
+            color: #8e0000;
+            text-align: center;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #444;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box; 
+            font-size: 1rem;
+            background-color: #fafafa;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #8e0000;
+            box-shadow: 0 0 5px rgba(142, 0, 0, 0.3);
+            background-color: #fff;
+        }
+        optgroup {
+            font-weight: bold;
+            color: #8e0000;
+        }
+        .submit-btn {
+            width: 100%;
+            background-color: #8e0000;
+            color: white;
+            border: none;
+            padding: 15px;
+            font-size: 1.2rem;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.2s;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            background-color: #b30000;
+            transform: translateY(-2px);
+        }
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #555;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back-link:hover {
+            color: #8e0000;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="order-container">
+        <h1>Place Your Order</h1>
+        <p class="subtitle">Fill out the form below to request your delicious meal.</p>
+        
+        <form action="thanks.html" method="GET">
+            
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required placeholder="e.g. Ali Ahmed">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required placeholder="ali@example.com">
+            </div>
+            
+            <div class="form-group">
+                <label for="food">Choose Food:</label>
+                <select id="food" name="food" required>
+                    <option value="">-- Select an item from the Menu --</option>
+                    
+                    <optgroup label="Soups">
+                        <option value="soup_1">Pumpkin Soup</option>
+                        <option value="soup_2">Miso Chicken Noodle</option>
+                        <option value="soup_3">Seafood Sushi Roll Soup</option>
+                        <option value="soup_4">Miso Soup</option>
+                        <option value="soup_5">Spicy Tom Yum</option>
+                    </optgroup>
+
+                    <optgroup label="Sushi Rolls">
+                        <option value="roll_1">Cooked salmon roll</option>
+                        <option value="roll_2">Salmon Tobiko</option>
+                        <option value="roll_3">Crazy Roll</option>
+                        <option value="roll_4">Tokyo Roll</option>
+                        <option value="roll_5">Shrimp ball roll</option>
+                    </optgroup>
+
+                    <optgroup label="Fried Sushi">
+                        <option value="fried_1">Crunchy salmon - 6 pieces</option>
+                        <option value="fried_2">Crunchy Shrimp & Avocado - 6 Pieces</option>
+                        <option value="fried_3">Sushi Rolls - 6 pieces</option>
+                        <option value="fried_4">Samurai Fire Roll</option>
+                        <option value="fried_5">Vegetarian Fried Sushi Roll</option>
+                    </optgroup>
+
+                    <optgroup label="Main Dishes">
+                        <option value="main_1">Mongolian beef</option>
+                        <option value="main_2">Cashew dish</option>
+                        <option value="main_3">Sweet and sour</option>
+                        <option value="main_4">Masala chicken</option>
+                        <option value="main_5">Sizzling Japanese Hot Pan</option>
+                    </optgroup>
+
+                    <optgroup label="Noodles">
+                        <option value="noodle_1">Pad Thai with Chicken</option>
+                        <option value="noodle_2">Meat ramen</option>
+                        <option value="noodle_3">Vermicelli Seafood</option>
+                        <option value="noodle_4">Chicken vermicelli</option>
+                        <option value="noodle_5">Asian seafood noodles</option>
+                    </optgroup>
+
+                    <optgroup label="Kids Meals">
+                        <option value="Kids_1">Kids meal 1</option>
+                        <option value="Kids_2">kids meal 2</option>
+                        <option value="Kids_3">kids 3</option>
+                        <option value="Kids_4">chicken tenders</option>
+                        <option value="Kids_5">French fries</option>
+                    </optgroup>
+
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity" min="1" max="20" required value="1">
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit Order</button>
+        </form>
+        
+        <a href="index.html" class="back-link">← Back to Menu</a>
+    </div>
+
+</body>
+</html>
